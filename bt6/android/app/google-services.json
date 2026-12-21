@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "478926940623",
+    "project_id": "bai6-ltmobile",
+    "storage_bucket": "bai6-ltmobile.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:478926940623:android:1f5e2ab275f2054398caba",
+        "android_client_info": {
+          "package_name": "com.example.b6"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCqaxeGTzKE0htVeeMoJPv--NQ6CkIMIFE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
